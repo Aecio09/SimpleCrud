@@ -24,7 +24,7 @@ export default function HomePage() {
 
   return (
     <div className="container mt-4">
-      <h1 className="mb-4">Administrador De Receitas</h1>
+      <h1 className="mb-4">Administrador De Gastos</h1>
 
       <div className="row mb-5">
         <div className="col-md-5">
