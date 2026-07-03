@@ -71,7 +71,7 @@ export default function HomePage() {
         <div className="col-12">
           <div className="card p-3">
             <h5>Totais por Pessoa</h5>
-            <TotalsTable refresh={refreshPerson} />
+            <TotalsTable refresh={refreshPerson + refreshTransaction} />
           </div>
         </div>
       </div>

@@ -11,17 +11,22 @@ Sistema de controle de gastos residenciais.
 
 ```
 simpleCrud/
-├── controller/        # endpoints da API
-├── service/           # regras de negócio
-├── entitie/           # modelos do banco
-├── dataBase/          # DbContext
-└── Migrations/        # migration EF Core
-
-front/simplecrud/
-└── src/
-    ├── components/    # PersonForm, PersonList, TransactionForm, TransactionList, TotalsTable
-    ├── pages/         # HomePage
-    └── services/      # api.ts (fetch para o backend)
+├── Backend/             # API .NET
+│   ├── controller/      # endpoints
+│   ├── service/         # regras de negócio
+│   ├── entitie/         # modelos do banco
+│   ├── dataBase/        # DbContext
+│   └── Migrations/      # migration EF Core
+│
+├── front/
+│   └── simplecrud/      # React + TypeScript
+│       └── src/
+│           ├── components/
+│           ├── pages/
+│           └── services/
+│
+├── README.md
+└── .gitignore
 ```
 
 ## Como rodar
@@ -29,7 +34,7 @@ front/simplecrud/
 ### Backend
 
 ```bash
-cd simpleCrud
+cd Backend
 dotnet ef database update
 dotnet run
 ```
